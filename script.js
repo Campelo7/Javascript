@@ -1,10 +1,9 @@
 
-// Trabalhando com saída de dados.
-console.log("Fui criado no arquivo JavaScript.");
+const idade = 36;
 
-// Tipos de dados.
-console.log("Hello"); // string
-console.log(37); // number
-console.log(true, false); // boolean
-console.log(null); // null
-console.log(undefined); //undefined
+if(idade > 18){
+console.log("Você é maior de idade.");
+} else {
+    console.log("Você é menor de idade.");
+}
+
